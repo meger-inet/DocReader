@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocReader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>📚 DocReader</h2>
+        <p>Pembaca dokumen PDF, Word, dan Excel</p>
+    </header>
+
+    <main>
+        <section class="toolbar">
+            <button onclick="chooseDocument()">＋ Buka Dokumen</button>
+            <button onclick="printDocument()">🖨 Cetak</button>
+            <button onclick="shareDocument()">↗ Bagikan</button>
+        </section>
+
+        <section class="history">
+            <h3>Riwayat Dokumen</h3>
+            <div id="historyList">Belum ada dokumen dibuka.</div>
+        </section>
+
+        <section class="viewer">
+            <h3 id="fileName">Belum ada dokumen</h3>
+            <div id="documentContent">
+                <p>Pilih dokumen untuk mulai membaca.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
